@@ -1,4 +1,5 @@
 Mission 1: Data Structures and Creating Functions in Python
+
 Exercise 1 Create a tuple that contains three numbers and print the last number from the tuple.
 
 Exercise 2: Create two sets and perform a union and an intersection operation between them.
